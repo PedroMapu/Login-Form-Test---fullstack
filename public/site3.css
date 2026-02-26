@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(115deg, #ff0044, #00ccff);
+}
+
+#titulo {
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.grupo-input {
+    display: flex;
+    align-items: center;
+    background: rgba(255,255,255, 0.2);
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 10px;
+    padding: 10px;
+}
+#container {
+  background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(15px); 
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+    
+    width: 380px;
+    padding: 40px 30px;
+    border-radius: 25px; 
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 380px;
+    padding: 40px 30px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.icone {
+    color: white; 
+    font-size: 22px; 
+    opacity: 0.8;
+    margin-right: 15px;
+}
+.input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 10px 0;
+    outline: none; // BORDA DE FOCO, APARECE AO CLICAR
+}
+
+.input::placeholder {
+    color: white;
+    opacity: 2;
+}
+
+#botao {
+    width: 100%;
+    background: transparent;;
+    font-size: 30px;
+    color: white;
+    border-radius: 30px;
+    font-family: sans-serif
+}
+
+#botao::hover {
+    background: #00b3e6;
+}
+
+.links-extras {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.links-extras a {
+    color: white;
+    font-size: 14px;
+    text-decoration: underline;
+    opacity: 0.8;
+
+}
+ /* COMPORTAMENTO QUANDO PASSA O MOUSE POR CIMA DO LINK */
+.links-extras a:hover {
+    opacity: 1;
+}
+
+.input.erro::placeholder {
+    color: #ff4141;
+}

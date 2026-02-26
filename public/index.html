@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="site3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+
+</head>
+<body>
+    <form action="/site3/" method="post">
+        <div id="container">
+            <h2 id="titulo">Login</h2>
+        <div class="grupo-input">
+            <span class="material-symbols-outlined icone">person</span>
+             <!-- No HTML usamos: class="material-symbols-outlined icone"
+O espaço separa duas classes independentes. 
+A primeira é do Google (desenha o formato do ícone). 
+A segunda (.icone) é a nossa, e usamos ela aqui no CSS 
+apenas para mudar a cor, tamanho e margem do desenho. -->
+
+            <input type="text" id="user" class='input' required placeholder="user">
+        </div>
+        <div class="grupo-input">
+            <span class="material-symbols-outlined icone">lock</span>
+            <input type="password" id="pass" class="input" required placeholder="Password">
+        </div>
+             <button type="submit" id="botao">Enter</button>
+
+            <div class = 'links-extras'>
+                <a href='#' id='forgot'><p>Forgot password</p></a> 
+                <a href="#" id="register"><p>Register</p></a>
+            </div>
+        </div>
+    </form>
+    <script src="site3.js"></script>
+</body>
+</html>
